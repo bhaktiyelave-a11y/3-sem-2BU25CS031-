@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+Initial project code with A Commit
+=======
+Initial project with A commit 
+code added by remote developer with commit C
+>>>>>>> 6e3b714531aa77632dbed3ecfa733b33340e46cd
